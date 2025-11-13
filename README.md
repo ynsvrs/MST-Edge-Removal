@@ -21,47 +21,47 @@ Implements Kruskal's MST, removes highest-weight edge, finds components, reconne
 
 ## 1. MST Construction
 
-Algorithm: Kruskal's Algorithm
-Data Structure: Union-Find (Disjoint Set) with path compression and union by rank
-Time Complexity: O(E log E) where E is the number of edges
+### Algorithm: Kruskal's Algorithm
+- Data Structure: Union-Find (Disjoint Set) with path compression and union by rank
+- Time Complexity: O(E log E) where E is the number of edges
 
 ## 2. Edge Removal
 
-Removes an edge from the MST (demonstration uses maximum weight edge)
-Results in two disconnected components
+- Removes an edge from the MST (demonstration uses maximum weight edge)
+- Results in two disconnected components
 
 ## 3. Component Detection
 
-Algorithm: Depth-First Search (DFS)
-Identifies all connected components after edge removal
-Time Complexity: O(V + E) where V is vertices and E is edges
+### Algorithm: Depth-First Search (DFS)
+- Identifies all connected components after edge removal
+- Time Complexity: O(V + E) where V is vertices and E is edges
 
 ## 4. Replacement Edge Finding
 
-Searches for minimum weight edge connecting the two components
-Ensures the new MST remains minimum
-Time Complexity: O(E)
+- Searches for minimum weight edge connecting the two components
+- Ensures the new MST remains minimum
+- Time Complexity: O(E)
 
 ---
 
 ## Implementation Details
 ### Edge Class
 
-Implements Comparable for sorting by weight
-Includes equals() and hashCode() for undirected edges
-Provides readable toString() output
+- Implements Comparable for sorting by weight
+- Includes equals() and hashCode() for undirected edges
+- Provides readable toString() output
 
 ### Graph Class
 
-Union-Find: Efficient cycle detection during MST construction
-Path Compression: Optimizes find operations
-Union by Rank: Balances tree height for better performance
+- Union-Find: Efficient cycle detection during MST construction
+- Path Compression: Optimizes find operations
+- Union by Rank: Balances tree height for better performance
 
 ### MSTEdgeRemoval Class
 
-Main driver program with clear step-by-step demonstration
-Formatted output for easy understanding
-Verification of tree connectivity after reconnection
+- Main driver program with clear step-by-step demonstration
+- Formatted output for easy understanding
+- Verification of tree connectivity after reconnection
 
 ## How to Run
 
